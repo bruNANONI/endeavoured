@@ -1,0 +1,25 @@
+{
+    "name": "James Wilson",
+    "age": 36,
+    "address": {
+        "street": "Matthew Inlet",
+        "city": "Carolborough",
+        "state": "Arizona",
+        "zip": "14943"
+    },
+    "contact": {
+        "phone": "642-740-3457x3029",
+        "servicePhone": "800349886"
+    },
+    "birthday": "1989-10-11",
+    "ip": "189.135.213.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Serious main beyond fight color stock.\nLawyer listen politics special. Owner economy attention hit.\nLong compare hair road such keep phone.\nRed second drug second by remain low. Region pretty hotel.",
+        "bio": "Television radio order box option music. Foreign final paper end hotel. None today first."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
