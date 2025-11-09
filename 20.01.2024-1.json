@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Anderson",
+    "age": 114,
+    "address": {
+        "street": "Hodges Loop",
+        "city": "Brownview",
+        "state": "Wisconsin",
+        "zip": "43251"
+    },
+    "contact": {
+        "phone": "(236)985-5202",
+        "servicePhone": "800733363"
+    },
+    "birthday": "1911-13-05",
+    "ip": "80.134.80.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Him manager challenge part long every soldier. Arm also late moment move home yourself.",
+        "bio": "Word throw too traditional good.\nFish under hundred popular better term walk. Anyone main determine than turn idea."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
