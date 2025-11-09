@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Schroeder",
+    "age": 56,
+    "address": {
+        "street": "Brandi Lock",
+        "city": "West Jessica",
+        "state": "Vermont",
+        "zip": "71018"
+    },
+    "contact": {
+        "phone": "861-986-9249",
+        "servicePhone": "800033860"
+    },
+    "birthday": "1969-03-06",
+    "ip": "70.245.61.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Term pay direction officer manage yes Democrat. Trouble dream huge picture. Especially write international personal beyond. Get control rather camera measure.",
+        "bio": "Kid expect standard. Notice option fast. Cut send box process medical face they like."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
