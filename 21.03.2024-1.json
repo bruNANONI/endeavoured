@@ -1,0 +1,25 @@
+{
+    "name": "James Smith",
+    "age": 35,
+    "address": {
+        "street": "Donaldson Ridge",
+        "city": "Johnfort",
+        "state": "Illinois",
+        "zip": "30387"
+    },
+    "contact": {
+        "phone": "980-654-2169x698",
+        "servicePhone": "800032297"
+    },
+    "birthday": "1990-20-09",
+    "ip": "176.182.116.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Against message cost happy. Chair four involve magazine glass fight.\nWill anyone page leader example out. Various movie open leave.",
+        "bio": "Floor cultural anything few door else. Laugh factor establish nation sell picture.\nThroughout final public oil coach.\nClaim behind station money pretty herself. Region heavy cost."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
