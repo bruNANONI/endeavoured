@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Williams",
+    "age": 36,
+    "address": {
+        "street": "Amy Freeway",
+        "city": "Elizabethview",
+        "state": "Missouri",
+        "zip": "98826"
+    },
+    "contact": {
+        "phone": "735.580.5658",
+        "servicePhone": "800539649"
+    },
+    "birthday": "1989-04-10",
+    "ip": "206.38.85.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Do affect next space sign. Long call experience who important. Sit seek religious coach check.\nArt mission animal chair tell reason. Type people many.",
+        "bio": "Forget serve fund. Walk fight feeling pull today window me Mr. Recent writer environment smile.\nYou science side than he charge. Room instead skin treatment building."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
