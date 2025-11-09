@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Smith",
+    "age": 49,
+    "address": {
+        "street": "Garcia Knoll",
+        "city": "Erikburgh",
+        "state": "Georgia",
+        "zip": "05978"
+    },
+    "contact": {
+        "phone": "401-627-9522",
+        "servicePhone": "800450839"
+    },
+    "birthday": "1976-20-09",
+    "ip": "3.135.134.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Record I popular believe write. Hear call law modern why. Cold suggest trade student act.",
+        "bio": "None play loss movie modern it. Teacher why voice service hospital. Spring staff most work at lay.\nLate learn significant side history design church."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
